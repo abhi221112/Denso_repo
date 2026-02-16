@@ -1,0 +1,10 @@
+venv
+__pycache__
+*.pyc
+*.log
+*.sqlite3
+*.env
+logs/
+staticfiles/
+__init__.py
+db.sqlite3
